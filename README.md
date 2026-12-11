@@ -16,9 +16,9 @@ This repository contains the code, intermediate files and reference values for a
 |---|---|
 | `v1-original-submission` | Original submission code |
 | `v2.0.0-revision` | First-round revision (length-matched segment level, estimator-aware controls, injection) |
-| `v2.1.0-revision` | Second-round revision (see `CHANGELOG.md`): 2,000-resample bootstrap, fixed-sample and channel-level window scans, position-adjusted pseudo-onset comparison, matching sensitivity, independence checks, difference-domain injection |
+| `v1.0-review` | Second-round revision (tag cited in the manuscript) (see `CHANGELOG.md`): 2,000-resample bootstrap, fixed-sample and channel-level window scans, position-adjusted pseudo-onset comparison, matching sensitivity, independence checks, difference-domain injection |
 
-Commits after the `v2.1.0-revision` tag change documentation only unless a later tag states otherwise.
+Commits after the `v1.0-review` tag change documentation only unless a later tag states otherwise.
 
 ## Summary of results
 

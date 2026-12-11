@@ -10,7 +10,7 @@
 ## v1-original-submission
 - Code as submitted originally (placebo contrast, sixteen-model attribution, Kendall W).
 
-## v2.1.0-revision (second-round revision, Scientific Reports)
+## v1.0-review (second-round revision, Scientific Reports)
 - Segment-level bootstrap recomputed with 2,000 resamples (rev8b_segment_level.py --n-boot 2000; output: rev8b_segment_level_boot2000.csv)
 - Matching redraws and caliper sensitivity: rev8_matching_sensitivity.py (the script cited in the manuscript as the supplementary matching script; outputs rev8_matching_sensitivity.csv, rev8_matching_summary.csv). It is a separate script from rev8_segment_level.py.
 - Length-matching tables (rev13), temporal-cluster CV (rev10_adjacency), official train/test split (rev18)
